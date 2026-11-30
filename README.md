@@ -9,7 +9,7 @@ Aplicação embarcada multitarefa e multinúcleo desenvolvida em C/C++ (framewor
 
 O sistema realiza a leitura contínua de um potenciômetro para modular o brilho de um LED via PWM em tempo real, utilizando uma interrupção externa com *debounce* para suspender e retomar dinamicamente a tarefa de aquisição de dados sem interromper a atuação.
 
-Checkpoint 2 - 
+Checkpoint 2 - sketch_nov30a.ino
 
 ![Montagens do Checkpoint2](https://github.com/delgadotorrecilha-sudo/RTOS/blob/main/WhatsApp%20Image%202026-11-30%20at%2010.55.05.jpeg)
 ![Resultados](https://github.com/delgadotorrecilha-sudo/RTOS/blob/main/WhatsApp%20Image%202026-11-30%20at%2010.55.05.jpeg)
