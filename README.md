@@ -12,3 +12,4 @@ O sistema realiza a leitura contínua de um potenciômetro para modular o brilho
 Checkpoint 2 - 
 
 ![Montagens do Checkpoint2](https://github.com/delgadotorrecilha-sudo/RTOS/blob/main/WhatsApp%20Image%202026-11-30%20at%2010.55.05.jpeg)
+![Resultados](https://github.com/delgadotorrecilha-sudo/RTOS/blob/main/WhatsApp%20Image%202026-11-30%20at%2010.55.05.jpeg)
